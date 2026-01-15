@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+  font-family: "Figtree", sans-serif;
+  font-size: 15pt;
+}
+
+html{
+  overflow-x: hidden;
+}
+
+body {
+  position: relative;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+::-webkit-scrollbar-button {
+  display: none;
+}
+
+body {
+  -ms-overflow-style: none;
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 30% 40%,
+      #3ac0f2 0%,
+      #1e1ddc 20%,
+      #4b2fc9 40%,
+      #a239ca 60%,
+      #e03cf6 80%,
+      #ff00cc 100%);
+  filter: blur(70%);
+  z-index: -1;
+  opacity: 1;
+}
+
+.Page-Container {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  min-height: 100vh;
+  /* Firefox */
+  -ms-overflow-style: none;
+  /* Internet Explorer e Edge legacy */
+}
+
+.Page-Container::-webkit-scrollbar {
+  display: none;
+  /* Chrome, Safari, Opera */
+}
+
+#app {
+  /*Page css  */
+  background-color: none;
+}
+
+#text {
+  display: flex;
+  height: 80vh;
+  justify-content: center;
+  align-items: center;
+  font-size: 40pt;
+}
+
+img {
+  filter: drop-shadow(0 0 0.2rem rgb(0, 0, 0));
+}
+
+.form-control {
+  filter: drop-shadow(0 0 0.2rem rgb(0, 0, 0));
+}
+
+.form-label {
+  filter: drop-shadow(0 0 0.2rem rgb(0, 0, 0));
+}
+
+h1,
+p {
+  filter: drop-shadow(0 0 0.2rem rgb(0, 0, 0));
+}
