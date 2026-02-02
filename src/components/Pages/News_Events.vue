@@ -8,18 +8,29 @@ import Footer from '../Footer.vue';
             <div class="card-container">
                 <div class="card">
                     <iframe
-                        src="https://www.linkedin.com/embed/feed/update/urn:li:share:7316018466690351105?collapsed=1"
+                        src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7420439284052131840?collapsed=1"
                         height="300" width="298.3" scrolling="no"></iframe>
                 </div>
                 <div class="card">
                     <iframe
-                        src="https://www.linkedin.com/embed/feed/update/urn:li:share:7327639186075746306?collapsed=1"
+                        src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7420821163926433792?collapsed=1"
                         height="300" width="298.3" scrolling="no"></iframe>
                 </div>
                 <div class="card">
-                    <div class="content">
-                        <h1><br><br>Soon...</h1>
-                    </div>
+                    <iframe
+                        src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7421465267920359424?collapsed=1"
+                        height="300" width="298.3" scrolling="no"></iframe>
+                </div>
+                <div class="card">
+                    <iframe
+                        src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7421529066836529152?collapsed=1"
+                        height="300" width="298.3" scrolling="no"></iframe>
+                </div>
+                <div class="card">
+                    <iframe
+                        src="https://www.linkedin.com/embed/feed/update/urn:li:activity:7422911503932063745?collapsed=1"
+                        height="300" width="298.3" scrolling="no">
+                    </iframe>
                 </div>
             </div>
         </section>
@@ -74,7 +85,7 @@ p {
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     margin-top: 2%;
     margin-bottom: 2%;
-    gap: 10px;
+    gap: 20px;
 }
 
 .card {
